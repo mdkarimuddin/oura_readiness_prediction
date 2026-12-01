@@ -135,7 +135,7 @@ python src/create_visualizations.py
 ✅ **4,500 synthetic records** (50 users × 90 days)  
 ✅ **Ensemble model** combining RF + LSTM  
 ✅ **Hyperparameter tuning** improved LSTM by 7.6%  
-✅ **Production-ready** code with proper validation
+✅ Code with train/validation split and proper evaluation
 
 ### Dataset Statistics
 - **Total Records**: 4,500 (after feature engineering: 4,100)
@@ -152,7 +152,7 @@ This project demonstrates:
 ✅ **Deep Learning Expertise** (LSTM, attention mechanisms)  
 ✅ **Time Series Forecasting** (multi-day ahead predictions)  
 ✅ **Personalization** (user-specific models)  
-✅ **Production-Ready ML** (proper validation, uncertainty quantification)  
+✅ Personal ML study project (validation + uncertainty quantification)
 ✅ **Understanding of Oura Data** (API structure, physiological relationships)
 
 ## 🛠️ Technologies
